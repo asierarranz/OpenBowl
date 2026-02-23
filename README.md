@@ -2,6 +2,8 @@
 
 🌐 **English** · [Español](README_ES.md) · [中文](README_CN.md)
 
+📖 [Formulas](docs/formulas.md) · [Prep Methods](docs/prep-methods.md) · [Soaking](docs/soaking-protocol.md) · [Bioavailability](docs/bioavailability-hacks.md) · [Nutrition Data](docs/nutrition-methodology.md) · [FAQ](docs/faq.md)
+
 **An open-source, nutrient-dense daily bowl. Versioned like software, eaten like food.**
 
 <p align="center">

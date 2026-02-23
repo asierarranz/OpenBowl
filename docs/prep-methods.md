@@ -1,3 +1,5 @@
+[← Home](../README.md) · [Formulas](formulas.md) · **Prep Methods** · [Soaking](soaking-protocol.md) · [Bioavailability](bioavailability-hacks.md) · [Nutrition Data](nutrition-methodology.md) · [FAQ](faq.md)
+
 # Preparation Methods
 
 Two tested ways to make OpenBowl: one using a Joyoung-style soy milk / soup machine, and one using just a pot and a blender.

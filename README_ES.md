@@ -1,5 +1,9 @@
 # OpenBowl
 
+🌐 [English](README.md) · **Español** · [中文](README_CN.md)
+
+📖 [Fórmulas](docs/formulas.md) · [Preparación](docs/prep-methods.md) · [Remojo](docs/soaking-protocol.md) · [Biodisponibilidad](docs/bioavailability-hacks.md) · [Datos Nutricionales](docs/nutrition-methodology.md) · [FAQ](docs/faq.md)
+
 **Un bowl nutritivo, denso y open-source para el día a día. Versionado como software, comido como comida.**
 
 <p align="center">

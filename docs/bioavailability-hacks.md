@@ -1,3 +1,5 @@
+[← Home](../README.md) · [Formulas](formulas.md) · [Prep Methods](prep-methods.md) · [Soaking](soaking-protocol.md) · **Bioavailability** · [Nutrition Data](nutrition-methodology.md) · [FAQ](faq.md)
+
 # Bioavailability & Nutrient Interactions
 
 How to get more out of the same ingredients. Not internet wellness mythology, just practical strategies based on how nutrient absorption actually works.

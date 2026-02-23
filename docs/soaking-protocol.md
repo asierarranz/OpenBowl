@@ -1,3 +1,5 @@
+[← Home](../README.md) · [Formulas](formulas.md) · [Prep Methods](prep-methods.md) · **Soaking** · [Bioavailability](bioavailability-hacks.md) · [Nutrition Data](nutrition-methodology.md) · [FAQ](faq.md)
+
 # Soaking Protocol
 
 Soaking improves texture, reduces cooking time, breaks down anti-nutrients (phytates), and makes legumes easier to blend and digest. It takes 30 seconds to set up the night before and makes a real difference.

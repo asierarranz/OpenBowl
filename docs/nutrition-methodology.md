@@ -1,3 +1,5 @@
+[← Home](../README.md) · [Formulas](formulas.md) · [Prep Methods](prep-methods.md) · [Soaking](soaking-protocol.md) · [Bioavailability](bioavailability-hacks.md) · **Nutrition Data** · [FAQ](faq.md)
+
 # Nutrition Estimation Methodology
 
 How the nutritional numbers in this project are estimated, and why you should treat them as useful approximations, not lab results.

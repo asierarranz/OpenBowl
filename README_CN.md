@@ -1,5 +1,9 @@
 # OpenBowl
 
+🌐 [English](README.md) · [Español](README_ES.md) · **中文**
+
+📖 [配方](docs/formulas.md) · [制作方法](docs/prep-methods.md) · [浸泡](docs/soaking-protocol.md) · [生物利用度](docs/bioavailability-hacks.md) · [营养数据](docs/nutrition-methodology.md) · [常见问题](docs/faq.md)
+
 **开源、高营养密度的日常碗食。像软件一样版本管理，像食物一样吃。**
 
 <p align="center">
