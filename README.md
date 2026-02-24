@@ -54,8 +54,8 @@ You don't need any special equipment. A pot and a blender will do.
 
 1. **Soak** the legumes (chickpeas, black beans, white beans, lentils) for 8–12 hours, overnight.
 2. **Rinse** everything well, especially quinoa. Peel and chop the carrots.
-3. **Cook** legumes and carrots in boiling water for about 45–55 minutes, until legumes are completely soft.
-4. **Add** broccoli and quinoa in the last 15 minutes.
+3. **Cook** legumes in boiling water for about 45–55 minutes, until completely soft.
+4. **Add** carrots, broccoli, and quinoa in the last 15 minutes.
 5. **Blend** to your desired texture. Add flax seeds and blend briefly (they gel if cooked too long in liquid).
 6. **Finish** with lemon juice and iodized salt. The lemon makes the bowl noticeably fresher and easier to eat, while significantly improving non-heme iron absorption.
 7. **Adjust** water until it feels right.

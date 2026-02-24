@@ -54,8 +54,8 @@ No necesitas ningún equipo especial. Una olla y una batidora son suficiente.
 
 1. **Remoja** las legumbres (garbanzos, alubias negras, alubias blancas, lentejas) durante 8–12 horas, toda la noche.
 2. **Enjuaga** todo bien, especialmente la quinoa. Pela y trocea las zanahorias.
-3. **Cuece** las legumbres y las zanahorias en agua hirviendo unos 45–55 minutos, hasta que las legumbres estén completamente blandas.
-4. **Añade** el brócoli y la quinoa en los últimos 15 minutos.
+3. **Cuece** las legumbres en agua hirviendo unos 45–55 minutos, hasta que estén completamente blandas.
+4. **Añade** las zanahorias, el brócoli y la quinoa en los últimos 15 minutos.
 5. **Tritura** hasta la textura que prefieras. Añade las semillas de lino y tritura brevemente (gelifican si se cuecen mucho en líquido).
 6. **Termina** con zumo de limón y sal yodada. El limón le da un punto fresco muy agradable que hace el bowl mucho más fácil de comer, y además mejora significativamente la absorción del hierro no hemo.
 7. **Ajusta** el agua hasta que quede como quieres.
