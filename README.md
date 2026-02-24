@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <em>Six ingredients, one bowl, zero guesswork.</em>
+  <em>Legumes, seeds, and vegetables. One bowl, zero guesswork.</em>
 </p>
 
 ---
@@ -20,23 +20,32 @@
 
 This is where it all starts. A friend who's obsessed with biohacking and healthy aging wrote me this formula. I tried it, liked it, and thought: more people should know about this. So I put it here, with the idea of improving it over time with her help and the help of whoever wants to join.
 
-| Ingredient   | Dry Weight | Soak Overnight? | Notes                              |
-| ------------ | ---------- | --------------- | ---------------------------------- |
-| Chickpeas    | 45 g       | Yes             |                                    |
-| Black beans  | 45 g       | Yes             |                                    |
-| White beans  | 45 g       | Yes             | Navy, cannellini, or similar       |
-| Lentils      | 10 g       | Yes (for simplicity) | Could soak separately      |
-| Flax seeds   | 20 g       | **No**          | Gels if soaked, add dry or last    |
-| Quinoa       | 20 g       | No (rinse well) | Rinse to remove saponins           |
+| Ingredient   | Weight (dry/raw)     | Soak Overnight? | Notes                              |
+| ------------ | -------------------- | --------------- | ---------------------------------- |
+| Chickpeas    | 25 g                 | Yes             |                                    |
+| Black beans  | 25 g                 | Yes             |                                    |
+| White beans  | 25 g                 | Yes             | Navy, cannellini, or similar       |
+| Lentils      | 25 g                 | Yes (for simplicity) | Could soak separately       |
+| Flax seeds   | 20 g                 | **No**          | Gels if soaked; add dry after cooking |
+| Quinoa       | 15 g                 | No (rinse well) | Rinse to remove saponins           |
+| Carrots      | 2 large (~150 g)     | —               | Peeled, chopped                    |
+| Broccoli     | 3 med-large crowns (~200 g) | —        | Cut into pieces                    |
 
-**Water:** 800–1200 ml, depending on how thick you want it.
+**After cooking, add cold:**
+
+| Addition     | Amount               | Why                                          |
+| ------------ | -------------------- | -------------------------------------------- |
+| Lemon juice  | ½ lemon              | Adds a pleasant freshness and boosts iron absorption |
+| Iodized salt | Pinch to taste       | Check label: not all table salt is iodized   |
+
+**Water:** 600–1000 ml (vegetables add moisture). Adjust for desired thickness.
 
 <p align="center">
   <img src="assets/dry-mix-detail.jpg" alt="Dry ingredient mix inside the Joyoung jug" width="360">
 </p>
 
 <p align="center">
-  <em>185 g of dry ingredients, ready for water and a cook cycle.</em>
+  <em>135 g dry + fresh vegetables, ready for water and a cook cycle. Single serving.</em>
 </p>
 
 ### How to Make It
@@ -44,11 +53,12 @@ This is where it all starts. A friend who's obsessed with biohacking and healthy
 You don't need any special equipment. A pot and a blender will do.
 
 1. **Soak** the legumes (chickpeas, black beans, white beans, lentils) for 8–12 hours, overnight.
-2. **Rinse** everything well, especially quinoa (it has a bitter coating called saponins).
-3. **Cook** in boiling water for about 45–55 minutes, until all legumes are completely soft.
-4. **Add** flax seeds and quinoa in the last 15–20 minutes (or cook separately).
-5. **Blend** to your desired texture.
-6. **Adjust** water until it feels right.
+2. **Rinse** everything well, especially quinoa. Peel and chop the carrots.
+3. **Cook** legumes and carrots in boiling water for about 45–55 minutes, until legumes are completely soft.
+4. **Add** broccoli and quinoa in the last 15 minutes.
+5. **Blend** to your desired texture. Add flax seeds and blend briefly (they gel if cooked too long in liquid).
+6. **Finish** with lemon juice and iodized salt. The lemon makes the bowl noticeably fresher and easier to eat, while significantly improving non-heme iron absorption.
+7. **Adjust** water until it feels right.
 
 **Target texture:** thick, spoonable cream. The spoon should stand up, but it's still moist. Not a drink.
 
@@ -84,9 +94,9 @@ The original recipe above is great, but it doesn't cover everything your body ne
 
 ### Formula 1, BASE
 
-This is the recipe you just read. ~37 g of protein, ~31 g of fiber, good iron, magnesium, folate, and more. It's a strong meal. It's not a complete diet by itself, and it doesn't pretend to be.
+This is the recipe you just read. ~35 g of protein, ~31 g of fiber, good iron, magnesium, folate, plus vitamins A and K from the vegetables. It's a strong single-serving meal designed to complement a varied daily diet. It's not a complete diet by itself, and it doesn't pretend to be.
 
-**What it doesn't cover:** B12, Vitamin D, iodine, EPA/DHA omega-3, vitamin C (destroyed by cooking), calcium, and depending on what else you eat, vitamins A/K and choline.
+**What it doesn't cover:** B12, vitamin D, EPA/DHA omega-3, and calcium is still low. Two Brazil nuts a day cover selenium for brain and thyroid health; a glass of fortified plant milk (soy, oat) helps with calcium and vitamin D.
 
 ### Formula 2, COMPLETE
 
@@ -95,9 +105,9 @@ Take Formula 1 and add a small "cold completion pack" to cover the gaps. The ide
 | When      | What                                                                        |
 | --------- | --------------------------------------------------------------------------- |
 | Morning   | Fortified soy milk (calcium, vitamin D) + a piece of fruit                 |
-| Main meal | OpenBowl + squeeze of lemon, iodized salt, and optionally a B12 + algae oil capsule |
+| Main meal | OpenBowl + B12 capsule + algae oil capsule                                  |
 
-That's it. Two moments in your day. Easy to remember, easy to sustain.
+That's it. Two moments in your day. Lemon and iodized salt are already part of the base recipe.
 
 ### Formula 3, PLUS++
 
@@ -109,22 +119,24 @@ For people who want to go further. Optional modules like selenium (Brazil nuts),
 
 ## Nutritional Coverage at a Glance
 
-| Nutrient            | Formula 1 (Base) | Formula 2 (Complete) | Formula 3 (Plus++) |
-| ------------------- | ----------------- | -------------------- | ------------------- |
-| Protein             | ✅ Strong (~37 g)  | ✅ Strong             | ✅ Strong            |
-| Fiber               | ✅ Excellent (~31 g) | ✅ Excellent        | ✅ Excellent         |
-| Iron (non-heme)     | ✅ Good (~11 mg)   | ✅✅ + Vit C boost    | ✅✅ Optimized       |
-| Zinc                | ✅ Moderate        | ✅ Moderate           | ✅ Moderate+         |
-| Magnesium           | ✅ Good (~285 mg)  | ✅ Good               | ✅ Good              |
-| Folate              | ✅ Excellent       | ✅ Excellent          | ✅ Excellent         |
-| B12                 | ❌ Gap             | ✅ Covered            | ✅ Covered           |
-| Vitamin D           | ❌ Gap             | ⚠️ Partial            | ✅ Covered           |
-| Vitamin C           | ❌ Cooked out      | ✅ Added cold         | ✅ Added cold        |
-| Iodine              | ❌ Gap             | ✅ Iodized salt       | ✅ Iodized salt      |
-| Calcium             | ⚠️ Low             | ✅ Fortified soy milk | ✅ Covered           |
-| EPA/DHA Omega-3     | ⚠️ ALA only (flax) | ✅ Algae oil          | ✅ Algae oil         |
-| Selenium            | ⚠️ Variable        | ⚠️ Variable           | ✅ Brazil nut        |
-| Choline             | ⚠️ Low             | ⚠️ Partial            | ✅ Soy lecithin      |
+| Nutrient            | Formula 1 (Base)         | Formula 2 (Complete) | Formula 3 (Plus++) |
+| ------------------- | ------------------------ | -------------------- | ------------------- |
+| Protein             | ✅ Strong (~35 g)         | ✅ Strong             | ✅ Strong            |
+| Fiber               | ✅ Excellent (~31 g)      | ✅ Excellent          | ✅ Excellent         |
+| Iron (non-heme)     | ✅ Good (~9.5 mg) + lemon | ✅✅ Optimized        | ✅✅ Optimized       |
+| Zinc                | ✅ Moderate (~6 mg)       | ✅ Moderate           | ✅ Moderate+         |
+| Magnesium           | ✅ Good (~295 mg)         | ✅ Good               | ✅ Good              |
+| Folate              | ✅ Good                   | ✅ Excellent          | ✅ Excellent         |
+| Vitamin A           | ✅ Excellent (carrots)    | ✅ Excellent          | ✅ Excellent         |
+| Vitamin K           | ✅ Excellent (broccoli)   | ✅ Excellent          | ✅ Excellent         |
+| Vitamin C           | ⚠️ Partial (lemon)        | ✅ + fruit            | ✅ + fruit           |
+| Iodine              | ⚠️ Partial (iodized salt) | ✅ Covered            | ✅ Covered           |
+| B12                 | ❌ Gap                    | ✅ Covered            | ✅ Covered           |
+| Vitamin D           | ❌ Gap                    | ⚠️ Partial            | ✅ Covered           |
+| Calcium             | ⚠️ Low-moderate (~310 mg) | ✅ Fortified soy milk | ✅ Covered           |
+| EPA/DHA Omega-3     | ⚠️ ALA only (flax)        | ✅ Algae oil          | ✅ Algae oil         |
+| Selenium            | ⚠️ Variable               | ⚠️ Variable           | ✅ Brazil nut        |
+| Choline             | ⚠️ Low                    | ⚠️ Partial            | ✅ Soy lecithin      |
 
 > ✅ = well covered · ⚠️ = partial or variable · ❌ = notable gap
 >

@@ -4,6 +4,37 @@ All notable changes to the OpenBowl formula are documented here.
 
 ---
 
+## [v1.1.0] Formula 1 Revised – Single Serving with Vegetables
+
+### Changed
+- Legume portions adjusted to single-serving size (25 g each, down from 45 g)
+- Lentils increased from 10 g to 25 g for balanced proportions
+- Quinoa reduced from 20 g to 15 g
+- Water range adjusted (600–1000 ml) to account for vegetable moisture
+- Lemon juice and iodized salt moved from Formula 2 to Formula 1
+
+### Added
+- 2 large carrots (~150 g) for vitamin A (>100% DV)
+- 3 broccoli crowns (~200 g) for vitamin K (>100% DV), calcium, and potassium
+- Lemon juice (½ lemon, cold) for flavor and iron absorption
+- Iodized salt as part of base recipe
+- Vitamin A and Vitamin K rows in nutritional coverage tables
+
+### Improved
+- Potassium more than doubled (~2,400 mg vs ~1,150 mg)
+- Calcium improved (~310 mg vs ~180 mg)
+- Thiamine improved (~1.0 mg vs ~0.7 mg)
+- Much more pleasant flavor thanks to lemon freshness
+- Better micronutrient diversity overall
+- Formula 1 nutrient coverage raised from ~60–70% to ~75–80% of daily targets
+
+### Trade-offs
+- Total calories slightly lower (~646 vs ~685 kcal)
+- Slightly less protein (~35 g vs ~37 g)
+- Iron slightly lower (~9.5 vs ~11 mg) but absorption improved by vitamin C from lemon
+
+---
+
 ## [v1.0.0] Initial Release
 
 First public release. Includes the full three-tier formula system, two preparation methods, soaking protocol, bioavailability guide, nutritional methodology, FAQ, and community templates.
