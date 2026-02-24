@@ -4,6 +4,13 @@ All notable changes to the OpenBowl formula are documented here.
 
 ---
 
+## [v1.1.1] Carrot cooking time fix
+
+### Changed
+- Carrots now added in the last 15 minutes (with broccoli and quinoa) instead of cooking from the start. 15 minutes is sufficient for beta-carotene bioavailability and blending. Simplifies the process to a single addition step.
+
+---
+
 ## [v1.1.0] Formula 1 Revised – Single Serving with Vegetables
 
 ### Changed
