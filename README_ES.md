@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <em>Seis ingredientes, un bowl, cero improvisación.</em>
+  <em>Legumbres, semillas y verduras. Un bowl, cero improvisación.</em>
 </p>
 
 ---
@@ -20,23 +20,32 @@
 
 Aquí empieza todo. Una amiga obsesionada con el biohacking y con envejecer de forma saludable me escribió esta fórmula. La probé, me gustó, y pensé: esto lo tiene que conocer más gente. Así que lo puse aquí, con la idea de ir mejorándolo con su ayuda y la de quien quiera sumarse.
 
-| Ingrediente       | Peso en seco | ¿Remojar toda la noche? | Notas                              |
-| ----------------- | ------------ | ------------------------ | ---------------------------------- |
-| Garbanzos         | 45 g         | Sí                       |                                    |
-| Alubias negras    | 45 g         | Sí                       |                                    |
-| Alubias blancas   | 45 g         | Sí                       | Tipo navy, cannellini, o similar   |
-| Lentejas          | 10 g         | Sí (por simplicidad)     | Se pueden remojar aparte           |
-| Semillas de lino  | 20 g         | **No**                   | Gelifican si se remojan, añadir en seco |
-| Quinoa            | 20 g         | No (enjuagar bien)       | Enjuagar para quitar saponinas     |
+| Ingrediente       | Peso (seco/crudo)        | ¿Remojar toda la noche? | Notas                              |
+| ----------------- | ------------------------ | ------------------------ | ---------------------------------- |
+| Garbanzos         | 25 g                     | Sí                       |                                    |
+| Alubias negras    | 25 g                     | Sí                       |                                    |
+| Alubias blancas   | 25 g                     | Sí                       | Tipo navy, cannellini, o similar   |
+| Lentejas          | 25 g                     | Sí (por simplicidad)     | Se pueden remojar aparte           |
+| Semillas de lino  | 20 g                     | **No**                   | Gelifican; añadir en seco tras la cocción |
+| Quinoa            | 15 g                     | No (enjuagar bien)       | Enjuagar para quitar saponinas     |
+| Zanahorias        | 2 grandes (~150 g)       | —                        | Peladas, troceadas                 |
+| Brócoli           | 3 coronas med-gdes (~200 g) | —                     | Cortado en trozos                  |
 
-**Agua:** 800–1200 ml, según lo espeso que lo quieras.
+**Tras la cocción, añadir en frío:**
+
+| Adición           | Cantidad                 | Por qué                                     |
+| ----------------- | ------------------------ | -------------------------------------------- |
+| Zumo de limón     | ½ limón                  | Da frescura y potencia la absorción de hierro |
+| Sal yodada        | Pellizco al gusto        | No toda la sal de mesa es yodada, revisar etiqueta |
+
+**Agua:** 600–1000 ml (las verduras aportan humedad). Ajustar al espesor deseado.
 
 <p align="center">
   <img src="assets/dry-mix-detail.jpg" alt="Mezcla de ingredientes secos dentro de la jarra Joyoung" width="360">
 </p>
 
 <p align="center">
-  <em>185 g de ingredientes secos, listos para agua y un ciclo de cocción.</em>
+  <em>135 g de ingredientes secos + verduras frescas, listos para agua y un ciclo de cocción. Ración individual.</em>
 </p>
 
 ### Cómo Prepararlo
@@ -44,11 +53,12 @@ Aquí empieza todo. Una amiga obsesionada con el biohacking y con envejecer de f
 No necesitas ningún equipo especial. Una olla y una batidora son suficiente.
 
 1. **Remoja** las legumbres (garbanzos, alubias negras, alubias blancas, lentejas) durante 8–12 horas, toda la noche.
-2. **Enjuaga** todo bien, especialmente la quinoa (tiene una capa amarga llamada saponinas).
-3. **Cuece** en agua hirviendo unos 45–55 minutos, hasta que todas las legumbres estén completamente blandas.
-4. **Añade** las semillas de lino y la quinoa en los últimos 15–20 minutos (o cuécelas aparte).
-5. **Tritura** hasta la textura que prefieras.
-6. **Ajusta** el agua hasta que quede como quieres.
+2. **Enjuaga** todo bien, especialmente la quinoa. Pela y trocea las zanahorias.
+3. **Cuece** las legumbres y las zanahorias en agua hirviendo unos 45–55 minutos, hasta que las legumbres estén completamente blandas.
+4. **Añade** el brócoli y la quinoa en los últimos 15 minutos.
+5. **Tritura** hasta la textura que prefieras. Añade las semillas de lino y tritura brevemente (gelifican si se cuecen mucho en líquido).
+6. **Termina** con zumo de limón y sal yodada. El limón le da un punto fresco muy agradable que hace el bowl mucho más fácil de comer, y además mejora significativamente la absorción del hierro no hemo.
+7. **Ajusta** el agua hasta que quede como quieres.
 
 **Textura objetivo:** crema espesa que se coma con cuchara. La cuchara se sostiene de pie, pero la mezcla sigue húmeda y jugosa. No es un batido.
 
@@ -84,9 +94,9 @@ La receta original es muy buena, pero no cubre todo lo que tu cuerpo necesita po
 
 ### Fórmula 1, BASE
 
-Es la receta que acabas de leer. ~37 g de proteína, ~31 g de fibra, buen hierro, magnesio, folato y más. Es una comida fuerte. No es una dieta completa por sí sola, y no pretende serlo.
+Es la receta que acabas de leer. ~35 g de proteína, ~31 g de fibra, buen hierro, magnesio, folato, y vitaminas A y K gracias a las verduras. Es una comida fuerte para una sola ración, pensada para complementar una dieta variada el resto del día. No es una dieta completa por sí sola, y no pretende serlo.
 
-**Lo que no cubre:** B12, vitamina D, yodo, omega-3 EPA/DHA, vitamina C (destruida por la cocción), calcio, y dependiendo de lo que comas aparte, vitaminas A/K y colina.
+**Lo que no cubre:** B12, vitamina D, omega-3 EPA/DHA, y el calcio sigue siendo bajo. Dos nueces de Brasil al día cubren el selenio (importante para la función cerebral y tiroidea); un vaso de leche vegetal fortificada (soja, avena) ayuda con calcio y vitamina D.
 
 ### Fórmula 2, COMPLETA
 
@@ -94,10 +104,10 @@ Toma la Fórmula 1 y añade un pequeño "pack de completado frío" para tapar la
 
 | Cuándo    | Qué                                                                         |
 | --------- | --------------------------------------------------------------------------- |
-| Mañana    | Leche de soja fortificada (calcio, vitamina D) + una pieza de fruta        |
-| Comida    | OpenBowl + chorrito de limón, sal yodada, y opcionalmente una cápsula de B12 + aceite de algas |
+| Mañana    | Leche vegetal fortificada (calcio, vitamina D) + una pieza de fruta        |
+| Comida    | OpenBowl + cápsula de B12 + cápsula de aceite de algas                      |
 
-Eso es todo. Dos momentos en tu día.
+Eso es todo. Dos momentos en tu día. El limón y la sal yodada ya forman parte de la receta base.
 
 ### Fórmula 3, PLUS++
 
@@ -109,22 +119,24 @@ Para quienes quieren ir más allá. Módulos opcionales como selenio (nueces de 
 
 ## Cobertura Nutricional
 
-| Nutriente           | Fórmula 1 (Base)  | Fórmula 2 (Completa) | Fórmula 3 (Plus++) |
-| ------------------- | ----------------- | --------------------- | ------------------- |
-| Proteína            | ✅ Fuerte (~37 g)  | ✅ Fuerte              | ✅ Fuerte            |
-| Fibra               | ✅ Excelente (~31 g) | ✅ Excelente        | ✅ Excelente         |
-| Hierro (no hemo)    | ✅ Bueno (~11 mg)  | ✅✅ + boost Vit C     | ✅✅ Optimizado      |
-| Zinc                | ✅ Moderado        | ✅ Moderado            | ✅ Moderado+         |
-| Magnesio            | ✅ Bueno (~285 mg) | ✅ Bueno               | ✅ Bueno             |
-| Folato              | ✅ Excelente       | ✅ Excelente           | ✅ Excelente         |
-| B12                 | ❌ Carencia        | ✅ Cubierto            | ✅ Cubierto          |
-| Vitamina D          | ❌ Carencia        | ⚠️ Parcial             | ✅ Cubierto          |
-| Vitamina C          | ❌ Se destruye     | ✅ Añadida en frío     | ✅ Añadida en frío   |
-| Yodo                | ❌ Carencia        | ✅ Sal yodada          | ✅ Sal yodada        |
-| Calcio              | ⚠️ Bajo            | ✅ Leche soja fortif.  | ✅ Cubierto          |
-| Omega-3 EPA/DHA     | ⚠️ Solo ALA (lino) | ✅ Aceite de algas     | ✅ Aceite de algas   |
-| Selenio             | ⚠️ Variable        | ⚠️ Variable            | ✅ Nuez de Brasil    |
-| Colina              | ⚠️ Bajo            | ⚠️ Parcial             | ✅ Lecitina de soja  |
+| Nutriente           | Fórmula 1 (Base)            | Fórmula 2 (Completa)  | Fórmula 3 (Plus++) |
+| ------------------- | --------------------------- | --------------------- | ------------------- |
+| Proteína            | ✅ Fuerte (~35 g)            | ✅ Fuerte              | ✅ Fuerte            |
+| Fibra               | ✅ Excelente (~31 g)         | ✅ Excelente           | ✅ Excelente         |
+| Hierro (no hemo)    | ✅ Bueno (~9,5 mg) + limón   | ✅✅ Optimizado        | ✅✅ Optimizado      |
+| Zinc                | ✅ Moderado (~6 mg)          | ✅ Moderado            | ✅ Moderado+         |
+| Magnesio            | ✅ Bueno (~295 mg)           | ✅ Bueno               | ✅ Bueno             |
+| Folato              | ✅ Bueno                     | ✅ Excelente           | ✅ Excelente         |
+| Vitamina A          | ✅ Excelente (zanahorias)    | ✅ Excelente           | ✅ Excelente         |
+| Vitamina K          | ✅ Excelente (brócoli)       | ✅ Excelente           | ✅ Excelente         |
+| Vitamina C          | ⚠️ Parcial (limón)           | ✅ + fruta             | ✅ + fruta           |
+| Yodo                | ⚠️ Parcial (sal yodada)      | ✅ Cubierto            | ✅ Cubierto          |
+| B12                 | ❌ Carencia                  | ✅ Cubierto            | ✅ Cubierto          |
+| Vitamina D          | ❌ Carencia                  | ⚠️ Parcial             | ✅ Cubierto          |
+| Calcio              | ⚠️ Bajo-moderado (~310 mg)   | ✅ Leche vegetal fort. | ✅ Cubierto          |
+| Omega-3 EPA/DHA     | ⚠️ Solo ALA (lino)           | ✅ Aceite de algas     | ✅ Aceite de algas   |
+| Selenio             | ⚠️ Variable                  | ⚠️ Variable            | ✅ Nuez de Brasil    |
+| Colina              | ⚠️ Bajo                      | ⚠️ Parcial             | ✅ Lecitina de soja  |
 
 > ✅ = bien cubierto · ⚠️ = parcial o variable · ❌ = carencia notable
 
