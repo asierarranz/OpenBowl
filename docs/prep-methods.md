@@ -2,27 +2,38 @@
 
 # Preparation Methods
 
-Two tested ways to make OpenBowl: one using a Joyoung-style soy milk / soup machine, and one using just a pot and a blender.
-
-**The machine is convenient, not required.** Every version of OpenBowl works with basic kitchen equipment.
+Two ways to make OpenBowl. The default one here is the Joyoung-style machine, because it's the easiest to repeat without thinking too much about it.
 
 ---
 
 ## Method A: Joyoung-Style Machine
 
-This is the primary tested setup. A Joyoung-style machine heats and blends in a single unit with preset programs. Many similar machines exist under different brands.
+This is the main setup. You load everything in, let it cook, then fix the texture with the blend programs.
+
+### Recommended sequence
+
+`Mode 3 -> Mode 8 -> Mode 7`
+
+- **Mode 3** = cook cycle, about **54 min**
+- **Mode 8** = gentle blend, about **2 min**
+- **Mode 7** = stronger blend, about **3 min**
+
+That full sequence puts you right around the one-hour mark.
 
 ### Steps
 
 1. **Soak** legumes overnight (8–12 hours). See [soaking-protocol.md](soaking-protocol.md).
-2. **Rinse** all soaked legumes. Rinse quinoa separately (saponins).
-3. **Add to machine:** soaked legumes, rinsed quinoa, flax seeds (dry), and water to the appropriate level (typically 800–1200 ml, check your machine's min/max marks).
-4. **Run a cook cycle.** On the tested unit, Mode 3 (营养粥 / Nutritious Porridge, ~54 min) works well.
-5. **Check texture.** If still coarse after cooking, run a short blend cycle: Mode 8 (Sweet Milkshake, ~2 min) to break up the mass, then optionally Mode 7 (Fruit/Vegetable Juice, ~3 min) for a finer polish.
-6. **Adjust water** for your target texture.
-7. **Let cool slightly** before adding the cold completion pack (lemon, salt, etc.).
+2. **Rinse** the soaked legumes and the quinoa. Chop the carrots and broccoli. No need to peel the carrots if they're clean.
+3. **Add to the machine:** soaked legumes, rinsed quinoa, flax seeds, carrots, broccoli, and **300–400 ml water**. **350 ml** is a good starting point on the tested setup.
+4. **Run Mode 3** (营养粥 / Nutritious Porridge, ~54 min).
+5. **Run Mode 8** (甜奶昔 / Sweet Milkshake, ~2 min) for a gentle blend.
+6. **If you want it smoother, run Mode 7** (果蔬汁 / Fruit/Vegetable Juice, ~3 min) as a final polish.
+7. **Check texture.** If it feels too thick, add a little more water and blend again briefly.
+8. **Let it cool a bit** before adding lemon juice and iodized salt.
 
-For very dense blends, the best sequence is: cook → gentle blend → polish blend → adjust water.
+On the tested setup, **600 ml was far too much** and the result came out almost like soup. Fresh vegetables release a lot of water during the cycle, so it makes more sense to start low and add more later if you need it.
+
+If your machine has a minimum fill line above this range, follow the machine's safety mark. In that case, use the lowest safe amount your machine allows.
 
 ### Thermal Protection
 
@@ -45,7 +56,7 @@ The tested unit has 8 preset programs. Included as a reference for users with si
 | 7 | 果蔬汁     | Fruit/Vegetable Juice    | ~3 min   | **Polish blend**           |
 | 8 | 甜奶昔     | Sweet Milkshake          | ~2 min   | **Gentle blend**           |
 
-Mode 3 cooks well but may leave texture coarse for very dense mixes. Mode 8 then Mode 7 is a good post-cook refinement sequence.
+For this bowl, the default flow is: **Mode 3, then Mode 8, then Mode 7 if needed**.
 
 ---
 
@@ -57,12 +68,13 @@ No special equipment. Just a pot, a blender (countertop, immersion, or food proc
 
 1. **Soak** legumes overnight (8–12 hours). See [soaking-protocol.md](soaking-protocol.md).
 2. **Rinse** soaked legumes and quinoa separately.
-3. **Combine in pot:** soaked legumes, quinoa, and water (start with ~1200 ml, you can adjust later).
+3. **Combine in pot:** soaked legumes and enough water to cook them comfortably.
 4. **Bring to boil,** then reduce to a steady simmer.
-5. **Simmer 45–55 minutes** until all legumes are completely soft. Chickpeas are usually the last to finish. Test by pressing one between your fingers: it should crush easily.
-6. **Add flax seeds** in the last 5–10 minutes, or add directly to the blender.
-7. **Blend** until you reach your target texture. Add water gradually if too thick.
-8. **Let cool slightly** before adding the cold completion pack.
+5. **Simmer until almost tender.** Chickpeas are usually the last to finish.
+6. **Add carrots, broccoli, and quinoa** in the last **5–10 minutes**.
+7. **Add flax seeds** at the end, or straight into the blender.
+8. **Blend** until you reach your target texture. Add water gradually if needed.
+9. **Let cool slightly** before adding lemon juice and iodized salt.
 
 ### Tips
 
@@ -70,6 +82,7 @@ No special equipment. Just a pot, a blender (countertop, immersion, or food proc
 - **Immersion blender:** Works directly in the pot. Slightly less smooth than a countertop blender, but fewer dishes.
 - **Batch cooking:** Make a double batch. Fridge for 2–3 days, freezer for up to 2 weeks.
 - **Pressure cooker:** Drops cooking time to ~15–20 minutes at pressure. Everything else stays the same.
+- **Water:** Start lower than you think and add more at the end. It's much easier that way.
 
 ---
 
@@ -88,14 +101,14 @@ No special equipment. Just a pot, a blender (countertop, immersion, or food proc
 | Aspect             | Joyoung-Style Machine        | Pot + Blender                 |
 | ------------------ | ---------------------------- | ----------------------------- |
 | Active time        | ~5 min (load + start)        | ~15 min (monitor + blend)     |
-| Total time         | ~55–65 min                   | ~60–70 min                    |
+| Total time         | ~59–62 min                   | ~60–70 min                    |
 | Cleanup            | One unit                     | Pot + blender                 |
 | Texture control    | Moderate (preset cycles)     | High (manual blending)        |
 | Motor stress risk  | Moderate (thermal protection) | Low (separate blending step) |
 | Equipment cost     | ~$50–100                     | Most kitchens already have this |
 
-Both methods give the same nutritional result. Pick whichever fits your kitchen.
+Both methods get you to the same bowl. The Joyoung is simpler day to day. The pot gives you a bit more control.
 
 ---
 
-*The machine saves effort. The pot gives you more control. Neither is better, just different.*
+*If you already have the machine, use it. If you don't, the pot version is still totally fine.*

@@ -5,109 +5,106 @@ title: OpenBowl — Español
 
 # OpenBowl
 
-[English](index.md) · **Español**
+<p>
+  <a href="en.md" class="btn">Read in English</a>
+</p>
 
-Un bowl nutritivo y open-source para el día a día. Una receta, cero improvisación.
+Esto es, básicamente, una comida para no tener que improvisar cada vez.
+Legumbres, quinoa, verduras, limón y poco más.
+Llena, sienta bien y, cuando le coges el punto, la tienes lista en una hora.
 
 ---
 
 ## Ingredientes
 
-Ración individual. Pesos en seco/crudo.
+Una ración. Pesos en seco o en crudo.
 
-| Ingrediente       | Cantidad                     | ¿Remojar toda la noche? | Notas                                     |
-| ----------------- | ---------------------------- | ------------------------ | ----------------------------------------- |
-| Garbanzos         | 25 g                         | Sí                       |                                           |
-| Alubias negras    | 25 g                         | Sí                       |                                           |
-| Alubias blancas   | 25 g                         | Sí                       | Tipo navy, cannellini, o similar          |
-| Lentejas          | 25 g                         | Sí (por simplicidad)     | Se pueden remojar aparte                  |
-| Semillas de lino  | 20 g                         | **No**                   | Gelifican; añadir en seco tras cocción    |
-| Quinoa            | 15 g                         | No (enjuagar bien)       | Enjuagar para quitar saponinas            |
-| Zanahorias        | 2 grandes (~150 g)           | —                        | Peladas, troceadas                        |
-| Brócoli           | 3 coronas med-gdes (~200 g)  | —                        | Cortado en trozos                         |
+| Ingrediente      | Cantidad                    | ¿Remojar? | Notas                            |
+| ---------------- | --------------------------- | ---------- | -------------------------------- |
+| Garbanzos        | 25 g                        | Sí         |                                  |
+| Alubias negras   | 25 g                        | Sí         |                                  |
+| Alubias blancas  | 25 g                        | Sí         | Tipo navy, cannellini o similar  |
+| Lentejas         | 25 g                        | Sí         | Por comodidad, yo las dejo con lo demás |
+| Semillas de lino | 20 g                        | No         | Mejor sin remojo                 |
+| Quinoa           | 15 g                        | No         | Enjuagar bien                    |
+| Zanahorias       | 2 grandes (~150 g)          | —          | Lavadas y en trozos              |
+| Brócoli          | 3 coronas medianas (~200 g) | —          | En trozos                        |
 
-**Tras la cocción, añadir en frío:**
+**Al final, ya fuera del calor:**
 
-| Adición           | Cantidad                 | Por qué                                              |
-| ----------------- | ------------------------ | ---------------------------------------------------- |
-| Zumo de limón     | ½ limón                  | Frescura y mejor absorción de hierro                 |
-| Sal yodada        | Pellizco al gusto        | No toda la sal de mesa es yodada — revisar etiqueta  |
+| Añadir          | Cantidad          | Para qué                             |
+| --------------- | ----------------- | ------------------------------------ |
+| Zumo de limón   | 1/2 limón         | Le da frescor y ayuda con el hierro  |
+| Sal yodada      | Al gusto          | Suma yodo sin complicarte más        |
 
-**Agua:** 600–1000 ml (las verduras aportan humedad). Ajustar al espesor deseado.
-
----
-
-## Pasos
-
-No necesitas equipo especial. Una olla y una batidora son suficiente.
-
-1. **Remoja** garbanzos, alubias negras, alubias blancas y lentejas toda la noche (8–12 horas).
-2. **Enjuaga** todo bien, especialmente la quinoa. Pela y trocea las zanahorias.
-3. **Cuece** las legumbres en agua hirviendo 45–55 minutos, hasta que estén completamente blandas.
-4. **Añade** zanahorias, brócoli y quinoa en los últimos 15 minutos.
-5. **Tritura** hasta la textura que prefieras. Añade las semillas de lino y tritura brevemente (gelifican si se cuecen demasiado).
-6. **Termina** con zumo de limón y sal yodada una vez templado.
-7. **Ajusta** el agua hasta obtener una crema espesa que se coma con cuchara.
-
-**Textura objetivo:** la cuchara se sostiene de pie, pero sigue húmedo y jugoso. No es un batido.
-
-> **¿Tienes una máquina tipo Joyoung?** Funciona genial y ahorra esfuerzo. Ver [Métodos de Preparación](docs/prep-methods.md) para el proceso completo.
-
-> **¿Dudas sobre el remojo?** Ver el [Protocolo de Remojo](docs/soaking-protocol.md).
+**Agua en Joyoung:** empieza con `300-400 ml`. `350 ml` es un buen punto de partida.
+Con estas cantidades, `600 ml` queda demasiado líquido. Mejor empezar corto y añadir luego si hace falta.
 
 ---
 
-## Qué Aporta
+## Cómo lo hago yo
 
-Una ración proporciona aproximadamente:
+La forma base aquí es con la Joyoung, porque es la más cómoda para repetir todos los días.
 
-| Nutriente        | Cantidad                                    |
-| ---------------- | ------------------------------------------- |
-| Proteína         | ~35 g (legumbres + quinoa)                  |
-| Fibra            | ~31 g (supera la recomendación diaria)      |
-| Hierro           | ~9,5 mg no hemo, potenciado por el limón    |
-| Vitamina A       | >100% VD (zanahorias)                       |
-| Vitamina K       | >100% VD (brócoli)                          |
-| Magnesio         | ~295 mg (~70% VD)                           |
-| Omega-3 ALA      | ~4,6 g (semillas de lino)                   |
+1. **Remoja** las legumbres toda la noche, unas `8-12 horas`.
+2. **Enjuaga** bien las legumbres y la quinoa. Trocea la zanahoria y el brócoli.
+3. **Mete en la jarra** las legumbres remojadas, la quinoa, el lino, la zanahoria, el brócoli y `350 ml` de agua.
+4. **Lanza el programa `3`**. Son unos `54 min` y hace la cocción.
+5. **Luego usa el programa `8`**. Son `2 min` y deja un triturado suave.
+6. **Si lo quieres más fino, remata con el programa `7`**. Son `3 min` más y queda más pulido.
+7. **Prueba la textura**. Si está demasiado espeso, añade un poco más de agua y da un toque extra de triturado.
+8. **Termina** con zumo de limón y sal yodada.
 
-### Qué Conviene Añadir
+**Orden recomendado:** `3 -> 8 -> 7`
 
-El bowl es una comida fuerte para una ración, no una dieta completa. Unas pocas adiciones cierran las carencias principales:
+**Tiempo total:** alrededor de `1 hora`
 
-| Carencia         | Solución sencilla                           |
-| ---------------- | ------------------------------------------- |
-| Vitamina B12     | Suplemento diario                           |
-| Vitamina D       | Leche vegetal fortificada o suplemento      |
-| Omega-3 EPA/DHA  | Cápsula de aceite de algas                  |
-| Calcio           | Leche vegetal fortificada (soja, avena)     |
-| Selenio          | 2 nueces de Brasil al día                  |
-
-Esto es la **Fórmula 1 (BASE)**. Hay dos niveles más — **COMPLETA** y **PLUS++** — que añaden complementos simples. Ver [Fórmulas](docs/formulas.md) para el sistema completo.
+> Si tu máquina tiene una marca mínima de agua por encima de ese rango, respeta el mínimo de la máquina. La idea aquí es no pasarse de agua, no saltarse una medida de seguridad.
 
 ---
 
-## Saber Más
+## Si no tienes Joyoung
 
-| Tema                                            | Enlace                                                         |
-| ----------------------------------------------- | -------------------------------------------------------------- |
-| Especificaciones (BASE / COMPLETA / PLUS++)     | [Fórmulas](docs/formulas.md)                                  |
-| Método Joyoung + olla y batidora                | [Métodos de Preparación](docs/prep-methods.md)                 |
-| Qué remojar, qué no                            | [Protocolo de Remojo](docs/soaking-protocol.md)                |
-| Sacar más nutrientes de los mismos alimentos    | [Biodisponibilidad](docs/bioavailability-hacks.md)             |
-| Cómo se estiman los números                     | [Metodología Nutricional](docs/nutrition-methodology.md)       |
-| Preguntas frecuentes                            | [FAQ](docs/faq.md)                                             |
+Con olla y batidora también sale bien.
+
+1. Cuece las legumbres hasta que estén casi hechas.
+2. Mete zanahoria, brócoli y quinoa en los últimos `5-10 min`.
+3. Añade el lino al final o justo antes de triturar.
+4. Tritura y ajusta el agua poco a poco.
+5. Termina con limón y sal yodada.
+
+---
+
+## Lo importante a nivel nutricional
+
+Sin darle demasiadas vueltas: esta base ya te da bastante proteína, mucha fibra, buen hierro, magnesio, folato y un buen empujón de vitaminas A y K gracias a la zanahoria y el brócoli.
+
+Lo que no cubre del todo por sí sola: `B12`, `vitamina D`, `omega-3 EPA/DHA` y parte del `calcio`.
+
+Si la quieres dejar más redonda, lo fácil es esto:
+
+- `B12` diaria
+- leche vegetal fortificada para calcio y vitamina D
+- aceite de algas para EPA/DHA
+- una o dos nueces de Brasil si quieres cubrir selenio sin pensarlo mucho
 
 ---
 
-## Contribuir
+## Si quieres más detalle
 
-¿Probaste una variación? ¿Encontraste un error? ¿Quieres corregir una errata? Abre un issue o PR. Ver [CONTRIBUTING.md](CONTRIBUTING.md).
+Si solo venías a por la receta, con lo de arriba te vale. Si quieres hilar más fino:
+
+- [Fórmulas](docs/formulas.md)
+- [Preparación](docs/prep-methods.md)
+- [Remojo](docs/soaking-protocol.md)
+- [Biodisponibilidad](docs/bioavailability-hacks.md)
+- [Metodología nutricional](docs/nutrition-methodology.md)
+- [FAQ](docs/faq.md)
 
 ---
+
+Si pruebas una variación o mejoras algo, perfecto. Está abierto a cambios. Más contexto en [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Licencia:** Código [MIT](LICENSE) · Contenido [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-OpenBowl no es consejo médico. Es una receta con estimaciones nutricionales. Consulta a un profesional si tienes dudas.
-
-*Receta original de Mimi, entregada en una servilleta sin control de versiones.*
+Esto no es consejo médico. Es una receta muy pensada, no una prescripción.

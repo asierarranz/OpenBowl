@@ -33,7 +33,7 @@ Built on the original seed formula, revised for single-serving portions with add
 | Iodized salt | Pinch to taste       | Iodine                                       |
 
 **Total dry weight:** ~135 g · **Fresh vegetables:** ~350 g
-**Water:** 600–1000 ml (vegetables add moisture; see [Hydration Guide](#hydration-guide))
+**Water:** For the Joyoung method, start with **300–400 ml** (**350 ml** is a good starting point). For pot + blender, use enough water to simmer comfortably and adjust while blending. See [Hydration Guide](#hydration-guide).
 
 **What changed from the original seed formula:**
 
@@ -227,18 +227,20 @@ Pick what applies to you.
 
 ## Hydration Guide
 
-Water determines texture. These are approximate ranges.
+Water determines texture, but the right amount depends a lot on the method. The ranges below are for the Joyoung-style machine, which keeps more moisture inside than a pot.
 
 | Texture Target | Water (approx.) | Description                           |
 | -------------- | --------------- | ------------------------------------- |
-| T1 (drinkable) | 1000–1200 ml    | Smooth, pourable, a thick drink       |
-| T2 (thick)     | 800–1000 ml     | Coats spoon, barely pourable          |
-| **T3 (spoonable, target)** | **600–800 ml** | **Spoon stands up, dense, moist, satisfying** |
-| T4 (block)     | < 600 ml        | Too dense, add more water             |
+| T1 (drinkable) | 450–550 ml      | Very loose, almost soup-like          |
+| T2 (thick)     | 375–450 ml      | Thick but still fairly soft           |
+| **T3 (spoonable, target)** | **300–375 ml** | **Dense, moist, and easy to eat with a spoon** |
+| T4 (too dense) | < 300 ml        | Too compact, add a little more water  |
 
-> Water ranges are lower than the original formula because the fresh vegetables (carrots, broccoli) release moisture during cooking.
+> Fresh vegetables release a lot of water during cooking, so this version needs much less added water than the early draft did.
 
-Start with more water (easier to blend) and reduce over time as you figure out your preference. It's much easier to add water than to remove it.
+Start low and add more only if needed. It's much easier to add water than remove it.
+
+> If your machine has a higher minimum fill line, follow the machine's safe minimum and treat these numbers as texture guidance.
 
 ---
 
