@@ -1,3 +1,4 @@
 theme: jekyll-theme-cayman
 title: OpenBowl
-description: Open-source biohacking for a repeatable daily meal. Practical, documented, testable.
+description: An open-source, nutrient-dense daily bowl. Practical, documented, testable.
+show_downloads: false

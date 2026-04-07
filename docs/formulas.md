@@ -1,8 +1,8 @@
-[← Home](../README.md) · **Formulas** · [Prep Methods](prep-methods.md) · [Soaking](soaking-protocol.md) · [Bioavailability](bioavailability-hacks.md) · [Nutrition Data](nutrition-methodology.md) · [FAQ](faq.md)
+[← Home](../index.md) · **Formulas** · [Prep Methods](prep-methods.md) · [Soaking](soaking-protocol.md) · [Bioavailability](bioavailability-hacks.md) · [Nutrition Data](nutrition-methodology.md) · [FAQ](faq.md)
 
 # Formula Specifications
 
-Full details on each formula level. For a quick overview, see the [README](../README.md).
+Full details on each formula level. For a quick overview, see the [home page](../index.md).
 
 ---
 

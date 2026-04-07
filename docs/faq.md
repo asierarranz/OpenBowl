@@ -1,4 +1,4 @@
-[← Home](../README.md) · [Formulas](formulas.md) · [Prep Methods](prep-methods.md) · [Soaking](soaking-protocol.md) · [Bioavailability](bioavailability-hacks.md) · [Nutrition Data](nutrition-methodology.md) · **FAQ**
+[← Home](../index.md) · [Formulas](formulas.md) · [Prep Methods](prep-methods.md) · [Soaking](soaking-protocol.md) · [Bioavailability](bioavailability-hacks.md) · [Nutrition Data](nutrition-methodology.md) · **FAQ**
 
 # FAQ
 
